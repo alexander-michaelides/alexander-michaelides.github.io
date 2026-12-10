@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["26D6J7KD9P.alexm.BingGo"],
+        "components": [
+          { "/": "/BingGo/trip/*", "comment": "Shared trips" }
+        ]
+      }
+    ]
+  }
+}
